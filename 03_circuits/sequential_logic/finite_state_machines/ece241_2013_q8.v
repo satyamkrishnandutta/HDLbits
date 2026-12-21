@@ -29,3 +29,4 @@ module top_module (
     
     assign z= (pstate==C && x==1);
 endmodule
+    
